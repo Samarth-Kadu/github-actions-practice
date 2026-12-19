@@ -1,6 +1,6 @@
 # Workflow
 # Should have name
-Name: Hello
+name: Hello
 
 # on tells when the workflow should run
 on:
@@ -9,7 +9,7 @@ on:
 #Jobs 
 # Jobs must be inside Workflow
 # Jobs tells what workflow should do
-Jobs: 
+jobs: 
    say-hello:       
      #creates an ephemeral container with ubuntu  running
      runs-on: ubuntu-latest
