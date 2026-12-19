@@ -1,0 +1,26 @@
+# Workflow
+# Should have name
+Name: Hello
+
+# on tells when the workflow should run
+on:
+  workflow_dispatch: 
+
+#Jobs 
+# Jobs must be inside Workflow
+# Jobs tells what workflow should do
+Jobs: 
+   say-hello:       
+     #creates an ephemeral container with ubuntu  running
+     runs-on: ubuntu-latest
+   
+     #Steps 
+     #Steps must be inside Jobs
+     steps: 
+       - Name: Say hello to everyone    # we have used list for steps since there could be multiple steps to be done.
+         run: echo " Hello"
+
+        #Actions
+        # Actions must be inside Steps
+      
+         
