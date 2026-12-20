@@ -5,7 +5,7 @@ name: Linter
 
 on: 
   push: 
-    paths: "app.py"
+    paths: "*.py"
 
 jobs:
   code:
@@ -13,7 +13,7 @@ jobs:
     steps:
     # this step will automatically clone the code of the current branch into the runner i.e.  ubunntu-latest
       - name: checkout the code
-        run: app.py
+        uses: actions/checkout@v4
     # this tool will install the linting tool
       - name: Install linter
         run: pip install ruff
