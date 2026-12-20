@@ -2,6 +2,8 @@
 
 #For this we will take a simple python file & do the needful.
 
+#here we will take a simple python code to  use the linkter  to check  the flow logic.
+
 # Python Program to calculate the square root
 
 # Note: change this value for a different result
