@@ -13,7 +13,7 @@ jobs:
     steps:
     # this step will automatically clone the code of the current branch into the runner i.e.  ubunntu-latest
       - name: checkout the code
-        uses: actions/checkout@v7
+        run: app.py
     # this tool will install the linting tool
       - name: Install linter
         run: pip install ruff
