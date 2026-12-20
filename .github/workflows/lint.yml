@@ -1,0 +1,19 @@
+#here we define the linter to check the errors, indentation, syntax etc into the code.
+# here when someone changes the code the linter will check the syntax, format  etc .
+
+name: Linter
+
+on: 
+  push: 
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest  
+    steps:
+    # this step will automatically clone the code of the current branch into the runner i.e.  ubunntu-latest
+      - name: checkout the code
+        uses: actions/checkout@v7
+    # this tool will install the linting tool
+      - name: Install linter
+        run: pip install ruff
